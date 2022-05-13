@@ -9,7 +9,7 @@ There will be periodic ShopeeDataExplorer Roadmap planning sessions. These will 
 |-
 | ShopeeDataExplorer-V1.1 || 05/18/2022 || Implement ShopeeDataExplorer as a command line interface application
 |-
-| ShopeeDataExplorer-V1.2 || 06/01/2022 || Implement CI/CD workflow 
+| ShopeeDataExplorer-V1.2 || 06/01/2022 || Implement CI/CD workflow and upstream pipy
 |-
 |  ShopeeDataExplorer-V1.3 || 07/01/2022 || Optimize the performance and refactor the application
 |}
