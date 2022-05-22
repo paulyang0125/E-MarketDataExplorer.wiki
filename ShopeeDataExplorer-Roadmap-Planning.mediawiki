@@ -5,15 +5,15 @@ There will be periodic ShopeeDataExplorer Roadmap planning sessions. These will 
 |-
 ! Release !! Release Date !! Features Included
 |-
-| ShopeeDataExplorer-V1 || 05/15/2022 || Implement the major features - ShopeeCrawler and ShopeeEDA
+| ShopeeDataExplorer-V1 || 05/18/2022 || Implement the major features - ShopeeCrawler and ShopeeEDA
 |-
-| ShopeeDataExplorer-V1.1 || 05/18/2022 || Implement ShopeeDataExplorer as a command line interface application
+| ShopeeDataExplorer-V1.1 || 05/28/2022 || Implement ShopeeDataExplorer as a command line interface application
 |-
-| ShopeeDataExplorer-V1.2 || 05/23/2022 || Implement CI/CD workflow
+| ShopeeDataExplorer-V1.2 || 05/30/2022 || Implement CI/CD workflow
 |-
-| ShopeeDataExplorer-V1.3 || 06/01/2022 || Implement asyncIO
+| ShopeeDataExplorer-V1.3 || 06/17/2022 || Implement asyncIO
 |-
-| ShopeeDataExplorer-V1.4 || 06/15/2022 || release and upstream to pipy
+| ShopeeDataExplorer-V1.4 || 06/27/2022 || release and upstream to pipy
 |-
-|  ShopeeDataExplorer-V1.5 || 07/01/2022 || Optimize the performance again and refactor the application OOP and make the good docs
+|  ShopeeDataExplorer-V1.5 || 07/07/2022 || Optimize the performance again and refactor the application OOP and make the good docs
 |}
