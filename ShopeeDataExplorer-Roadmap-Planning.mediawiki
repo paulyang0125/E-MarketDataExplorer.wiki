@@ -13,7 +13,7 @@ There will be periodic ShopeeDataExplorer Roadmap planning sessions. These will 
 |-
 | ShopeeDataExplorer-V1.3 || 06/17/2022 || Implement asyncIO
 |-
-| ShopeeDataExplorer-V1.4 || 06/27/2022 || release and upstream to pipy and release the binaries for Windows, Mac and Linux
+| ShopeeDataExplorer-V1.4 || 06/27/2022 || release and upstream to pipy and release the binaries for Windows, Mac, and Linux
 |-
-|  ShopeeDataExplorer-V1.5 || 07/07/2022 || Optimize the performance again and refactor the application OOP and make the good docs
+|  ShopeeDataExplorer-V1.5 || 07/07/2022 || Optimize the performance again and refactor the application OOP to scale more data source
 |}
