@@ -1,0 +1,23 @@
+There will be periodic E-MarketDataExplorer Roadmap planning sessions. These will define the new capabilities to be delivered by the E-MarketDataExplorer project in its next release. It's expected that new feature contributions will be aligned with the roadmap.
+
+{| class="wikitable"
+|+ Roadmap
+|-
+! Release !! Release Date !! Features Included
+|-
+| E-MarketDataExplorer-V1 || 05/18/2022 || Implement the major features - ShopeeCrawler and ShopeeEDA
+|-
+| E-MarketDataExplorer-V1.1 || 05/27/2022 || Implement ShopeeDataExplorer as a command line interface application
+|-
+| E-MarketDataExplorer-V1.2 || 05/31/2022 || Implement CI/CD workflow and pass the most common tests and get badges
+|-
+| E-MarketDataExplorer-V1.3 || 06/17/2022 || Implement asyncIO for I/O bound tasks 
+|-
+| E-MarketDataExplorer-V1.4 || 06/27/2022 || Release of sole async version 
+|-
+| E-MarketDataExplorer-V1.5 || 07/07/2022 || Upstream to pipy and release the binaries for Windows, Mac, and Linux
+|-
+| E-MarketDataExplorer-V1.6 || 08/07/2022 || Optimize the performance again by multiple processes
+|-
+| E-MarketDataExplorer-V1.7 || 09/07/2022 || Implement other data sources and List cli command and selenium version
+|}
